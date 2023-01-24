@@ -1,4 +1,6 @@
+
 [Home](Home.md) - Page1
+
 ***
 
 This is an example how you can build a custom wiki using markdown. It does not have a sidebar and footer. But is has the advantage that you can work in pull requests on the changes and you have the wiki close to your code (for auto generation, or to do modifications alongside with your code changes).
